@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Jo-jo Mavoungou 👋
 
-<!--
-**jomav123/jomav123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Third-year IT student at WSB Merito University (Wrocław)  
+💻 Passionate about Python development, cloud technologies, and building practical projects  
+⚡ Interested in backend development, automation, and embedded systems
 
-Here are some ideas to get you started:
+## 🚀 Projects & Work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔹 Flask CRUD Application
+A full CRUD web application built with Flask, SQLAlchemy, and SQLite.  
+Includes authentication, form handling, and deployment to Azure App Service.
+
+### 🔹 Django Web Application
+A Django project structured for cloud deployment.  
+Configured environment variables, routing, templates, and Azure deployment settings.
+
+### 🔹 AWS LAMP / EC2 Project
+Configured an EC2 instance with Apache, PHP, MariaDB, and phpMyAdmin.  
+Managed VPC, security groups, SSH access, and S3 storage.
+
+### 🔹 Arduino Door Lock System
+Built a PIN‑controlled electronic door lock using Arduino, keypad, LEDs, and a micro‑servo.  
+Simulated and assembled the full hardware prototype.
+
+## 🛠️ Technologies & Tools
+
+**Languages:** Python, SQL, HTML/CSS, C++  
+**Frameworks:** Flask, Django  
+**Cloud:** Azure, AWS (EC2, S3, VPC)  
+**Databases:** SQLite, MySQL  
+**Tools:** Git, GitHub, Linux, VS Code, Docker (basic)
+
+## 🌍 Languages
+🇫🇷 French (native)  
+🇬🇧 English (B2)  
+🇵🇱 Polish (B1)
+
+## 📫 Contact
+📧 djemsmavoungou@gmail.com  
+🔗 LinkedIn: *add your link here*  
