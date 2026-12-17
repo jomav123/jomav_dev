@@ -23,21 +23,21 @@ End-to-end cloud infrastructure provisioned with **Terraform** and deployed on *
 - Automated Azure resource management (ACR, Managed PostgreSQL, Virtual Networks) via modular Terraform scripts.
 - Containerized workloads using optimized, multi-stage Docker builds pushed to Azure Container Registry.
 - Configured Kubernetes self-healing workloads (liveness/readiness probes, rolling updates, Secret management).
-- Implemented **GitHub Actions CI/CD** to run automated unit tests and push container tags on PR merge.
+- Implemented **GitHub Actions CI/CD** to run automated unit tests and push container tags on Pull Request merge.
 - Added metrics collection and dashboard visualization via **Prometheus & Grafana**.
 
-#### 🔹 [AWS Multi-Tier Infrastructure & Automation](https://github.com/jomav123) *(link your repo)*
+#### 🔹 [AWS Multi-Tier Infrastructure & Automation](https://github.com/jomav123) 
 Cloud architecture and automation across AWS core infrastructure.
 - Designed a custom multi-tier **VPC** with public/private subnets, NAT/Internet Gateways, and strict Security Groups.
 - Provisioned Amazon EC2 compute layers connected to **RDS (MariaDB)** and backed by S3/EFS storage.
 - Created automated maintenance utilities using **Python (Boto3)** and Bash for backups and log analysis.
 
-#### 🔹 [Automated Flask Microservice & CI/CD Pipeline](https://github.com/jomav123) *(link your repo)*
+#### 🔹 [Automated Flask Microservice & CI/CD Pipeline](https://github.com/jomav123) 
 Production-patterned CRUD application emphasizing zero-downtime deployment.
 - Integrated Flask and SQLAlchemy with **Azure SQL** and **Azure Blob Storage**.
 - Configured GitHub Actions workflows for automated code linting, environment secret injection, and continuous delivery to Azure App Service.
 
-#### 🔹 [Infrastructure & Systems Automation Scripts](https://github.com/jomav123) *(link your repo)*
+#### 🔹 [Infrastructure & Systems Automation Scripts](https://github.com/jomav123) 
 Collection of production-focused **Bash & Python** administration tools.
 - Automated server bootstrapping, package installs, and systemd service creation.
 - Custom log-parser analyzing Nginx/Apache access logs to detect anomalous error rate spikes.
