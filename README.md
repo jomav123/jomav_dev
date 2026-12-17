@@ -28,7 +28,7 @@ End-to-end cloud infrastructure provisioned with **Terraform** and deployed on *
 - Automated Azure resource management (ACR, Managed PostgreSQL, Virtual Networks) via modular Terraform scripts.
 - Containerized workloads using optimized, multi-stage Docker builds pushed to Azure Container Registry.
 - Configured Kubernetes self-healing workloads (liveness/readiness probes, rolling updates, Secret management).
-- Implemented **GitHub Actions CI/CD** to run automated unit tests and push container tags on PR merge.
+- Implemented **GitHub Actions CI/CD** to run automated unit tests and push container tags on Pull Request merge.
 - Added metrics collection and dashboard visualization via **Prometheus & Grafana**.
 
 #### 🔹 [AWS Multi-Tier Infrastructure & Automation](https://github.com/jomav123) 
